@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T17:25:05-05:00",
+  "generated_at": "2026-11-28T17:35:06-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-28T22:02:51Z"
+      "heartbeat": "2026-11-28T22:32:52Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-28T16:59:12-05:00"
+      "heartbeat": "2026-11-28T17:29:12-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-28T16:57:19-05:00"
+      "heartbeat": "2026-11-28T17:27:19-05:00"
     },
     {
       "id": "newsletter",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-11-28T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-11-28T16:58:54-05:00"
+      "heartbeat": "2026-11-28T17:28:54-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-28T16:59:12-05:00"
+      "heartbeat": "2026-11-28T17:29:12-05:00"
     }
   ],
   "edges": [
@@ -674,7 +674,7 @@
       "id": "integrity:freshness:repo-doctor.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 22.0h ago",
+      "headline": "repo-doctor laptop (Needs-you) is out of sync — 22.5h ago",
       "node": "ops.integrity"
     },
     {
@@ -688,7 +688,7 @@
       "id": "integrity:freshness:sweep-pr-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 1.3d ago",
+      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 1.4d ago",
       "node": "ops.integrity"
     },
     {
