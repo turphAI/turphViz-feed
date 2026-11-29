@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T05:26:18-05:00",
+  "generated_at": "2026-11-29T05:36:19-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T10:03:00Z"
+      "heartbeat": "2026-11-29T10:33:01Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T04:59:14-05:00"
+      "heartbeat": "2026-11-29T05:29:14-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T04:57:21-05:00"
+      "heartbeat": "2026-11-29T05:27:21-05:00"
     },
     {
       "id": "newsletter",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-11-28T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T04:58:56-05:00"
+      "heartbeat": "2026-11-29T05:28:56-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T04:59:14-05:00"
+      "heartbeat": "2026-11-29T05:29:14-05:00"
     }
   ],
   "edges": [
@@ -688,7 +688,7 @@
       "id": "integrity:freshness:sweep-pr-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 1.8d ago",
+      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 1.9d ago",
       "node": "ops.integrity"
     },
     {
