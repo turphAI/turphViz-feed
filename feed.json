@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:26:30-05:00",
+  "generated_at": "2026-11-29T07:36:32-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T12:03:02Z"
+      "heartbeat": "2026-11-29T12:33:02Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T06:59:15-05:00"
+      "heartbeat": "2026-11-29T07:29:15-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T06:57:22-05:00"
+      "heartbeat": "2026-11-29T07:27:22-05:00"
     },
     {
       "id": "newsletter",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-11-28T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T06:58:56-05:00"
+      "heartbeat": "2026-11-29T07:28:57-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T06:59:15-05:00"
+      "heartbeat": "2026-11-29T07:29:15-05:00"
     }
   ],
   "edges": [
@@ -681,7 +681,7 @@
       "id": "integrity:freshness:auth-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "auth-watch laptop (Systems) is out of sync — 2.0d ago",
+      "headline": "auth-watch laptop (Systems) is out of sync — 2.1d ago",
       "node": "ops.integrity"
     },
     {
@@ -689,13 +689,6 @@
       "app": "integrity",
       "priority": 2,
       "headline": "sweep-pr-watch laptop (Systems) is out of sync — 1.9d ago",
-      "node": "ops.integrity"
-    },
-    {
-      "id": "integrity:records-agree:witness",
-      "app": "integrity",
-      "priority": 2,
-      "headline": "witness findings vs Issues is out of sync — 23 resolved findings with no re-check receipt, so never confirmed (divergent-drug-normalizers, uploads-unbounded-phi, llm-extraction-failure-not-surfaced, +20 more)",
       "node": "ops.integrity"
     },
     {
