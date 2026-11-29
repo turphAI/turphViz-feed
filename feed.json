@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:57:04-05:00",
+  "generated_at": "2026-11-29T13:07:05-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T17:33:06Z"
+      "heartbeat": "2026-11-29T18:03:07Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T12:29:16-05:00"
+      "heartbeat": "2026-11-29T12:59:16-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T12:27:23-05:00"
+      "heartbeat": "2026-11-29T12:57:23-05:00"
     },
     {
       "id": "newsletter",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T11:58:25-05:00",
+      "heartbeat": "2026-11-29T12:58:25-05:00",
       "warnings": [
         "No pipeline activity in 187d"
       ]
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-11-29T08:05:06-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T12:28:58-05:00"
+      "heartbeat": "2026-11-29T12:58:58-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-29T12:29:16-05:00"
+      "heartbeat": "2026-11-29T12:59:16-05:00"
     }
   ],
   "edges": [
@@ -688,7 +688,7 @@
       "id": "integrity:freshness:sweep-pr-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 2.1d ago",
+      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 2.2d ago",
       "node": "ops.integrity"
     },
     {
