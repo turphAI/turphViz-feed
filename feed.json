@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:29:12-05:00",
+  "generated_at": "2026-11-30T08:39:14-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-30T13:03:21Z"
+      "heartbeat": "2026-11-30T13:33:22Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-30T07:59:21-05:00"
+      "heartbeat": "2026-11-30T08:29:21-05:00"
     },
     {
       "id": "insurance",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-30T07:59:21-05:00"
+      "heartbeat": "2026-11-30T08:29:21-05:00"
     }
   ],
   "edges": [
@@ -674,7 +674,7 @@
       "id": "integrity:freshness:repo-doctor.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 2.5d ago",
+      "headline": "repo-doctor laptop (Needs-you) is out of sync — 2.6d ago",
       "node": "ops.integrity"
     },
     {
