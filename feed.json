@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T13:59:53-05:00",
+  "generated_at": "2026-11-30T14:09:54-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-11-30T18:33:26Z"
+      "heartbeat": "2026-11-30T19:03:26Z"
     },
     {
       "id": "hiking",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-11-30T13:02:26Z",
+      "last_run_at": "2026-11-30T19:05:44Z",
       "queue_depth": 0,
-      "heartbeat": "2026-11-30T13:49:44-05:00"
+      "heartbeat": "2026-11-30T14:05:44-05:00"
     },
     {
       "id": "relo",
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-11-30-afternoon",
+      "at": "2026-11-30T19:05:44Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Afternoon digest · kept 34/5",
+      "detail_url": "#/news/2026-11-30-afternoon",
+      "magnitude": 0.694
+    },
     {
       "id": "digest_published-2026-11-30-morning",
       "at": "2026-11-30T13:02:26Z",
@@ -658,15 +667,6 @@
       "headline": "Morning digest · kept 26/5",
       "detail_url": "#/news/2026-11-07-morning",
       "magnitude": 0.634
-    },
-    {
-      "id": "digest_published-2026-11-06-afternoon",
-      "at": "2026-11-06T19:06:51Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Afternoon digest · kept 38/7",
-      "detail_url": "#/news/2026-11-06-afternoon",
-      "magnitude": 0.717
     }
   ],
   "attention": [
