@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:02:59-05:00",
+  "generated_at": "2026-12-01T09:13:00-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-01T14:01:55Z"
+      "heartbeat": "2026-12-01T14:03:41Z"
     },
     {
       "id": "hiking",
@@ -672,64 +672,8 @@
       "id": "integrity:freshness:repo-doctor.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 12.5h ago",
+      "headline": "repo-doctor laptop (Needs-you) is out of sync — 13.0h ago",
       "node": "ops.integrity"
-    },
-    {
-      "id": "integrity:freshness:sweep-pr-watch.laptop",
-      "app": "integrity",
-      "priority": 2,
-      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 4.0d ago",
-      "node": "ops.integrity"
-    },
-    {
-      "id": "sweep-pr:laptop-newsletter-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check newsletter on laptop — probe is blind",
-      "node": "ops.sweep-pr"
-    },
-    {
-      "id": "sweep-pr:laptop-retirement_location-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check retirement_location on laptop — probe is blind",
-      "node": "ops.sweep-pr"
-    },
-    {
-      "id": "sweep-pr:laptop-witness-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check witness on laptop — probe is blind",
-      "node": "ops.sweep-pr"
-    },
-    {
-      "id": "sweep-pr:laptop-insurance-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check insurance on laptop — probe is blind",
-      "node": "ops.sweep-pr"
-    },
-    {
-      "id": "sweep-pr:laptop-turph-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check turph on laptop — probe is blind",
-      "node": "ops.sweep-pr"
-    },
-    {
-      "id": "sweep-pr:laptop-turphfolio-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check turphfolio on laptop — probe is blind",
-      "node": "ops.sweep-pr"
-    },
-    {
-      "id": "sweep-pr:laptop-turphUtilities-probe",
-      "app": "sweep-pr",
-      "priority": 2,
-      "headline": "sweep-pr-watch couldn't check turphUtilities on laptop — probe is blind",
-      "node": "ops.sweep-pr"
     }
   ]
 }
