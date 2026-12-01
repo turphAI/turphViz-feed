@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:02:49-05:00",
+  "generated_at": "2026-12-01T08:12:51-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-01T12:33:39Z"
+      "heartbeat": "2026-12-01T13:03:40Z"
     },
     {
       "id": "hiking",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-11-30T19:05:44Z",
+      "last_run_at": "2026-12-01T13:03:16Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-01T07:49:49-05:00"
+      "heartbeat": "2026-12-01T08:03:16-05:00"
     },
     {
       "id": "relo",
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-01-morning",
+      "at": "2026-12-01T13:03:16Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Morning digest · kept 15/5",
+      "detail_url": "#/news/2026-12-01-morning",
+      "magnitude": 0.5
+    },
     {
       "id": "digest_published-2026-11-30-afternoon",
       "at": "2026-11-30T19:05:44Z",
@@ -658,15 +667,6 @@
       "headline": "Afternoon digest · kept 0/0",
       "detail_url": "#/news/2026-11-07-afternoon",
       "magnitude": 0.0
-    },
-    {
-      "id": "digest_published-2026-11-07-morning",
-      "at": "2026-11-07T13:04:31Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Morning digest · kept 26/5",
-      "detail_url": "#/news/2026-11-07-morning",
-      "magnitude": 0.634
     }
   ],
   "attention": [
@@ -674,14 +674,14 @@
       "id": "integrity:freshness:repo-doctor.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 11.5h ago",
+      "headline": "repo-doctor laptop (Needs-you) is out of sync — 12.0h ago",
       "node": "ops.integrity"
     },
     {
       "id": "integrity:freshness:sweep-pr-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 3.9d ago",
+      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 4.0d ago",
       "node": "ops.integrity"
     },
     {
