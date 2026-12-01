@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:03:09-05:00",
+  "generated_at": "2026-12-01T10:13:11-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-01T14:33:41Z"
+      "heartbeat": "2026-12-01T15:03:41Z"
     },
     {
       "id": "hiking",
@@ -667,13 +667,5 @@
       "magnitude": 0.483
     }
   ],
-  "attention": [
-    {
-      "id": "integrity:freshness:repo-doctor.laptop",
-      "app": "integrity",
-      "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 13.5h ago",
-      "node": "ops.integrity"
-    }
-  ]
+  "attention": []
 }
