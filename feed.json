@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:32:05-05:00",
+  "generated_at": "2026-12-01T03:42:07-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-01T08:03:36Z"
+      "heartbeat": "2026-12-01T08:33:36Z"
     },
     {
       "id": "hiking",
@@ -681,7 +681,7 @@
       "id": "integrity:freshness:sweep-pr-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 3.7d ago",
+      "headline": "sweep-pr-watch laptop (Systems) is out of sync — 3.8d ago",
       "node": "ops.integrity"
     },
     {
