@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:30:47-05:00",
+  "generated_at": "2026-11-30T19:40:50-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-01T00:03:30Z"
+      "heartbeat": "2026-12-01T00:33:30Z"
     },
     {
       "id": "hiking",
@@ -674,7 +674,7 @@
       "id": "integrity:freshness:auth-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "auth-watch laptop (Systems) is out of sync — 3.5d ago",
+      "headline": "auth-watch laptop (Systems) is out of sync — 3.6d ago",
       "node": "ops.integrity"
     },
     {
