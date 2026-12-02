@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T06:55:59-05:00",
+  "generated_at": "2026-12-02T07:06:01-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T11:33:57Z"
+      "heartbeat": "2026-12-02T12:03:58Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T06:29:32-05:00"
+      "heartbeat": "2026-12-02T06:59:33-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T06:27:37-05:00"
+      "heartbeat": "2026-12-02T06:57:37-05:00"
     },
     {
       "id": "newsletter",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T05:58:34-05:00",
+      "heartbeat": "2026-12-02T06:58:34-05:00",
       "warnings": [
         "No pipeline activity in 190d"
       ]
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T08:10:10-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T06:29:11-05:00"
+      "heartbeat": "2026-12-02T06:59:11-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T06:29:32-05:00"
+      "heartbeat": "2026-12-02T06:59:33-05:00"
     }
   ],
   "edges": [
@@ -667,5 +667,13 @@
       "magnitude": 0.674
     }
   ],
-  "attention": []
+  "attention": [
+    {
+      "id": "integrity:records-agree:witness",
+      "app": "integrity",
+      "priority": 2,
+      "headline": "witness findings vs Issues is out of sync — 23 resolved findings with no re-check receipt, so never confirmed (divergent-drug-normalizers, uploads-unbounded-phi, llm-extraction-failure-not-surfaced, +20 more); 3 open findings with no Issue (failed-extraction-blocks-reingest, dep-npm-cross-spawn, dep-npm-terser)",
+      "node": "ops.integrity"
+    }
+  ]
 }
