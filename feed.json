@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T06:29:04-05:00",
+  "generated_at": "2026-12-03T06:39:05-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T11:10:05Z"
+      "heartbeat": "2026-12-03T11:34:16Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T05:59:38-05:00"
+      "heartbeat": "2026-12-03T06:29:38-05:00"
     },
     {
       "id": "insurance",
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-02T06:30:02-05:00"
+      "heartbeat": "2026-12-03T06:30:02-05:00"
     },
     {
       "id": "vasospasm",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-02T08:05:02-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T05:59:16-05:00"
+      "heartbeat": "2026-12-03T06:29:16-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T05:59:38-05:00"
+      "heartbeat": "2026-12-03T06:29:38-05:00"
     }
   ],
   "edges": [
@@ -672,7 +672,7 @@
       "id": "integrity:freshness:repo-doctor.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 10.5h ago",
+      "headline": "repo-doctor laptop (Needs-you) is out of sync — 11.0h ago",
       "node": "ops.integrity"
     }
   ]
