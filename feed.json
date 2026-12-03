@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:59:14-05:00",
+  "generated_at": "2026-12-03T08:09:16-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T12:34:17Z"
+      "heartbeat": "2026-12-03T13:04:17Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T07:29:38-05:00"
+      "heartbeat": "2026-12-03T07:59:39-05:00"
     },
     {
       "id": "insurance",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-02T19:05:07Z",
+      "last_run_at": "2026-12-03T13:09:04Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T07:50:03-05:00"
+      "heartbeat": "2026-12-03T08:09:04-05:00"
     },
     {
       "id": "relo",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-02T08:05:02-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T07:29:16-05:00"
+      "heartbeat": "2026-12-03T07:59:16-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-03T07:29:38-05:00"
+      "heartbeat": "2026-12-03T07:59:39-05:00"
     }
   ],
   "edges": [
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-03-morning",
+      "at": "2026-12-03T13:09:04Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Morning digest · kept 53/7",
+      "detail_url": "#/news/2026-12-03-morning",
+      "magnitude": 0.779
+    },
     {
       "id": "digest_published-2026-12-02-afternoon",
       "at": "2026-12-02T19:05:07Z",
@@ -656,15 +665,6 @@
       "headline": "Afternoon digest · kept 23/6",
       "detail_url": "#/news/2026-11-10-afternoon",
       "magnitude": 0.605
-    },
-    {
-      "id": "digest_published-2026-11-10-morning",
-      "at": "2026-11-10T13:04:55Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Morning digest · kept 26/5",
-      "detail_url": "#/news/2026-11-10-morning",
-      "magnitude": 0.634
     }
   ],
   "attention": [
@@ -672,7 +672,7 @@
       "id": "integrity:freshness:repo-doctor.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "repo-doctor laptop (Needs-you) is out of sync — 12.0h ago",
+      "headline": "repo-doctor laptop (Needs-you) is out of sync — 12.5h ago",
       "node": "ops.integrity"
     }
   ]
