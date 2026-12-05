@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:27:23-05:00",
+  "generated_at": "2026-12-05T06:37:24-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T11:10:04Z"
+      "heartbeat": "2026-12-05T11:34:53Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T05:59:50-05:00"
+      "heartbeat": "2026-12-05T06:29:50-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T05:57:53-05:00"
+      "heartbeat": "2026-12-05T06:27:53-05:00"
     },
     {
       "id": "newsletter",
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-04T06:30:00-05:00"
+      "heartbeat": "2026-12-05T06:30:03-05:00"
     },
     {
       "id": "vasospasm",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-04T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T05:59:25-05:00"
+      "heartbeat": "2026-12-05T06:29:25-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T05:59:50-05:00"
+      "heartbeat": "2026-12-05T06:29:50-05:00"
     }
   ],
   "edges": [
