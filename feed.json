@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:57:32-05:00",
+  "generated_at": "2026-12-05T08:07:34-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T12:34:54Z"
+      "heartbeat": "2026-12-05T13:04:54Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T07:29:50-05:00"
+      "heartbeat": "2026-12-05T07:59:50-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T07:27:53-05:00"
+      "heartbeat": "2026-12-05T07:57:53-05:00"
     },
     {
       "id": "newsletter",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-04T19:05:46Z",
+      "last_run_at": "2026-12-05T13:04:15Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T07:50:17-05:00"
+      "heartbeat": "2026-12-05T08:04:15-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T06:58:44-05:00",
+      "heartbeat": "2026-12-05T07:58:44-05:00",
       "warnings": [
         "No pipeline activity in 193d"
       ]
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-04T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T07:29:25-05:00"
+      "heartbeat": "2026-12-05T07:59:26-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T07:29:50-05:00"
+      "heartbeat": "2026-12-05T07:59:50-05:00"
     }
   ],
   "edges": [
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-05-morning",
+      "at": "2026-12-05T13:04:15Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Morning digest · kept 23/5",
+      "detail_url": "#/news/2026-12-05-morning",
+      "magnitude": 0.605
+    },
     {
       "id": "digest_published-2026-12-04-afternoon",
       "at": "2026-12-04T19:05:46Z",
@@ -656,15 +665,6 @@
       "headline": "Afternoon digest · kept 23/4",
       "detail_url": "#/news/2026-11-12-afternoon",
       "magnitude": 0.605
-    },
-    {
-      "id": "digest_published-2026-11-12-morning",
-      "at": "2026-11-12T13:07:09Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Morning digest · kept 44/6",
-      "detail_url": "#/news/2026-11-12-morning",
-      "magnitude": 0.746
     }
   ],
   "attention": []
