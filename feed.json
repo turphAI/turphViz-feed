@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T12:28:01-05:00",
+  "generated_at": "2026-12-05T12:38:03-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T17:04:57Z"
+      "heartbeat": "2026-12-05T17:34:57Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T11:59:51-05:00"
+      "heartbeat": "2026-12-05T12:29:51-05:00"
     },
     {
       "id": "insurance",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-05T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T11:59:26-05:00"
+      "heartbeat": "2026-12-05T12:29:26-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T11:59:51-05:00"
+      "heartbeat": "2026-12-05T12:29:51-05:00"
     }
   ],
   "edges": [
@@ -667,5 +667,13 @@
       "magnitude": 0.605
     }
   ],
-  "attention": []
+  "attention": [
+    {
+      "id": "integrity:freshness:auth-watch.laptop",
+      "app": "integrity",
+      "priority": 2,
+      "headline": "auth-watch laptop (Systems) is out of sync — 1.3d ago",
+      "node": "ops.integrity"
+    }
+  ]
 }
