@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:30:39-05:00",
+  "generated_at": "2026-12-06T07:40:40-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-06T12:05:11Z"
+      "heartbeat": "2026-12-06T12:35:12Z"
     },
     {
       "id": "hiking",
@@ -672,14 +672,7 @@
       "id": "integrity:freshness:auth-watch.laptop",
       "app": "integrity",
       "priority": 2,
-      "headline": "auth-watch laptop (Systems) is out of sync — 2.0d ago",
-      "node": "ops.integrity"
-    },
-    {
-      "id": "integrity:records-agree:witness",
-      "app": "integrity",
-      "priority": 2,
-      "headline": "witness findings vs Issues is out of sync — 23 resolved findings with no re-check receipt, so never confirmed (divergent-drug-normalizers, uploads-unbounded-phi, llm-extraction-failure-not-surfaced, +20 more)",
+      "headline": "auth-watch laptop (Systems) is out of sync — 2.1d ago",
       "node": "ops.integrity"
     }
   ]
