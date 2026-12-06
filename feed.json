@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T19:38:58-05:00",
+  "generated_at": "2026-12-05T19:58:59-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T19:27:56-05:00"
+      "heartbeat": "2026-12-05T19:57:56-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-05T19:01:19Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T19:20:20-05:00"
+      "heartbeat": "2026-12-05T19:50:20-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-05T18:58:45-05:00",
+      "heartbeat": "2026-12-05T19:58:45-05:00",
       "warnings": [
         "No pipeline activity in 193d"
       ]
