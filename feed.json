@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:32:44-05:00",
+  "generated_at": "2026-12-07T15:52:47-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T20:22:45Z"
+      "heartbeat": "2026-12-07T20:52:46Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:22:44-05:00"
+      "heartbeat": "2026-12-07T15:52:44-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:22:44-05:00"
+      "heartbeat": "2026-12-07T15:52:44-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-07T19:07:40Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:22:45-05:00"
+      "heartbeat": "2026-12-07T15:52:45-05:00"
     },
     {
       "id": "relo",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-07T08:05:07-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:22:44-05:00"
+      "heartbeat": "2026-12-07T15:52:44-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:22:44-05:00"
+      "heartbeat": "2026-12-07T15:52:44-05:00"
     }
   ],
   "edges": [
@@ -669,11 +669,25 @@
   ],
   "attention": [
     {
-      "id": "integrity:liveness:api",
-      "app": "integrity",
+      "id": "newsletter:subscription_lapsed",
+      "app": "newsletter",
       "priority": 2,
-      "headline": "turph /api/today is out of sync — unreachable or HTTP None",
-      "node": "ops.integrity"
+      "headline": "Claude subscription login has lapsed — re-auth the mini before newsletter synthesis bills the API",
+      "detail_url": "#/app/newsletter"
+    },
+    {
+      "id": "auth:mini-claude-subscription",
+      "app": "auth",
+      "priority": 2,
+      "headline": "Claude CLI subscription login (sweep reviewer + digest synthesis) has lapsed on mini — re-auth; automation that needs it is failing silently",
+      "node": "ops.auth"
+    },
+    {
+      "id": "auth:mini-anthropic-api-credit",
+      "app": "auth",
+      "priority": 2,
+      "headline": "Anthropic API key and credit (navigator, concept graph, review and fallback calls) has lapsed on mini — re-auth; automation that needs it is failing silently",
+      "node": "ops.auth"
     }
   ]
 }
