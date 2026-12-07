@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:22:44-05:00",
+  "generated_at": "2026-12-07T15:32:44-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T20:05:36Z"
+      "heartbeat": "2026-12-07T20:22:45Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:00:03-05:00"
+      "heartbeat": "2026-12-07T15:22:44-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T14:58:05-05:00"
+      "heartbeat": "2026-12-07T15:22:44-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-07T19:07:40Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T15:20:33-05:00"
+      "heartbeat": "2026-12-07T15:22:45-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T14:58:51-05:00",
+      "heartbeat": "2026-12-07T15:22:44-05:00",
       "warnings": [
         "No pipeline activity in 195d"
       ]
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T06:30:04-05:00"
+      "heartbeat": "2026-12-07T15:22:45-05:00"
     },
     {
       "id": "vasospasm",
@@ -667,5 +667,13 @@
       "magnitude": 0.4
     }
   ],
-  "attention": []
+  "attention": [
+    {
+      "id": "integrity:liveness:api",
+      "app": "integrity",
+      "priority": 2,
+      "headline": "turph /api/today is out of sync — unreachable or HTTP None",
+      "node": "ops.integrity"
+    }
+  ]
 }
