@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:25:24-05:00",
+  "generated_at": "2026-12-07T08:35:26-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T08:00:02-05:00"
+      "heartbeat": "2026-12-07T08:30:02-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T07:58:04-05:00"
+      "heartbeat": "2026-12-07T08:28:04-05:00"
     },
     {
       "id": "newsletter",
@@ -160,9 +160,9 @@
       "kind": "pipeline",
       "desc": "Wearable/weather ingestion + correlation research for a coronary vasospasm case; only pipeline-health metadata surfaces, never the underlying clinical data.",
       "status": "ok",
-      "last_run_at": "2026-12-06T08:05:02-05:00",
+      "last_run_at": "2026-12-07T08:05:07-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T07:59:35-05:00"
+      "heartbeat": "2026-12-07T08:29:35-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-07T08:00:02-05:00"
+      "heartbeat": "2026-12-07T08:30:02-05:00"
     }
   ],
   "edges": [
@@ -230,6 +230,22 @@
       "magnitude": 0.643
     },
     {
+      "id": "weather_run-2026-12-07",
+      "at": "2026-12-07T08:05:07-05:00",
+      "app": "vasospasm",
+      "kind": "run_completed",
+      "headline": "Weather ingest completed — 7 weather days, 168 hourly rows",
+      "detail_url": null
+    },
+    {
+      "id": "oura_run-2026-12-07",
+      "at": "2026-12-07T08:00:12-05:00",
+      "app": "vasospasm",
+      "kind": "run_completed",
+      "headline": "Oura ingest completed — 4267 rows across 10 endpoints",
+      "detail_url": null
+    },
+    {
       "id": "digest_published-2026-12-06-afternoon",
       "at": "2026-12-06T19:02:50Z",
       "app": "newsletter",
@@ -246,22 +262,6 @@
       "headline": "Morning digest · kept 5/1",
       "detail_url": "#/news/2026-12-06-morning",
       "magnitude": 0.25
-    },
-    {
-      "id": "weather_run-2026-12-06",
-      "at": "2026-12-06T08:05:02-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Weather ingest completed — 7 weather days, 168 hourly rows",
-      "detail_url": null
-    },
-    {
-      "id": "oura_run-2026-12-06",
-      "at": "2026-12-06T08:00:13-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Oura ingest completed — 5229 rows across 10 endpoints",
-      "detail_url": null
     },
     {
       "id": "digest_published-2026-12-05-afternoon",
