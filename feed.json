@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:54:31-05:00",
+  "generated_at": "2026-12-08T14:14:33-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-08T13:05:29Z",
+      "last_run_at": "2026-12-08T19:06:58Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T13:52:52-05:00"
+      "heartbeat": "2026-12-08T14:06:58-05:00"
     },
     {
       "id": "relo",
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-08-afternoon",
+      "at": "2026-12-08T19:06:58Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Afternoon digest · kept 34/7",
+      "detail_url": "#/news/2026-12-08-afternoon",
+      "magnitude": 0.694
+    },
     {
       "id": "digest_published-2026-12-08-morning",
       "at": "2026-12-08T13:05:29Z",
@@ -656,15 +665,6 @@
       "headline": "Morning digest · kept 25/4",
       "detail_url": "#/news/2026-11-16-morning",
       "magnitude": 0.625
-    },
-    {
-      "id": "digest_published-2026-11-15-afternoon",
-      "at": "2026-11-15T19:02:51Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Afternoon digest · kept 9/5",
-      "detail_url": "#/news/2026-11-15-afternoon",
-      "magnitude": 0.375
     }
   ],
   "attention": []
