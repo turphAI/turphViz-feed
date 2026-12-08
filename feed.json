@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:24:00-05:00",
+  "generated_at": "2026-12-08T07:54:02-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T12:22:58Z"
+      "heartbeat": "2026-12-08T12:52:58Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T07:22:48-05:00"
+      "heartbeat": "2026-12-08T07:52:48-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T07:22:48-05:00"
+      "heartbeat": "2026-12-08T07:52:48-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-07T19:07:40Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T07:22:50-05:00"
+      "heartbeat": "2026-12-08T07:52:50-05:00"
     },
     {
       "id": "relo",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-07T08:05:07-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T07:22:47-05:00"
+      "heartbeat": "2026-12-08T07:52:47-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-08T07:22:48-05:00"
+      "heartbeat": "2026-12-08T07:52:48-05:00"
     }
   ],
   "edges": [
@@ -667,13 +667,5 @@
       "magnitude": 0.4
     }
   ],
-  "attention": [
-    {
-      "id": "newsletter:subscription_lapsed",
-      "app": "newsletter",
-      "priority": 2,
-      "headline": "Claude subscription login has lapsed — re-auth the mini before newsletter synthesis bills the API",
-      "detail_url": "#/app/newsletter"
-    }
-  ]
+  "attention": []
 }
