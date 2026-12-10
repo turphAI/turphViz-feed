@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:37:42-05:00",
+  "generated_at": "2026-12-10T06:57:44-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-10T11:23:34Z"
+      "heartbeat": "2026-12-10T11:53:34Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-10T06:23:01-05:00"
+      "heartbeat": "2026-12-10T06:53:01-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-10T06:23:01-05:00"
+      "heartbeat": "2026-12-10T06:53:01-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-09T19:05:22Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-10T06:23:04-05:00"
+      "heartbeat": "2026-12-10T06:53:04-05:00"
     },
     {
       "id": "relo",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-09T08:05:03-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-10T06:22:57-05:00"
+      "heartbeat": "2026-12-10T06:52:57-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-10T06:23:01-05:00"
+      "heartbeat": "2026-12-10T06:53:01-05:00"
     }
   ],
   "edges": [
