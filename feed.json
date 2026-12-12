@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:01:22-05:00",
+  "generated_at": "2026-12-12T07:31:24-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T11:54:11Z"
+      "heartbeat": "2026-12-12T12:24:11Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T06:53:14-05:00"
+      "heartbeat": "2026-12-12T07:23:14-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T06:53:14-05:00"
+      "heartbeat": "2026-12-12T07:23:14-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-11T19:05:33Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T06:53:18-05:00"
+      "heartbeat": "2026-12-12T07:23:18-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T06:22:59-05:00",
+      "heartbeat": "2026-12-12T07:22:59-05:00",
       "warnings": [
         "No pipeline activity in 200d"
       ]
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-11T08:05:21-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T06:53:07-05:00"
+      "heartbeat": "2026-12-12T07:23:07-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-12T06:53:14-05:00"
+      "heartbeat": "2026-12-12T07:23:14-05:00"
     }
   ],
   "edges": [
