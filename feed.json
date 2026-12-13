@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:03:54-05:00",
+  "generated_at": "2026-12-13T14:23:56-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T13:53:22-05:00"
+      "heartbeat": "2026-12-13T14:23:22-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T13:53:22-05:00"
+      "heartbeat": "2026-12-13T14:23:22-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-13T19:02:42Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T14:02:43-05:00"
+      "heartbeat": "2026-12-13T14:23:27-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T13:23:03-05:00",
+      "heartbeat": "2026-12-13T14:23:03-05:00",
       "warnings": [
         "No pipeline activity in 201d"
       ]
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-13T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T13:53:14-05:00"
+      "heartbeat": "2026-12-13T14:23:14-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T13:53:22-05:00"
+      "heartbeat": "2026-12-13T14:23:22-05:00"
     }
   ],
   "edges": [
