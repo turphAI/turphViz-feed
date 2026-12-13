@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:33:19-05:00",
+  "generated_at": "2026-12-13T09:53:21-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-13T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-13T09:23:13-05:00"
+      "heartbeat": "2026-12-13T09:53:13-05:00"
     },
     {
       "id": "witness",
