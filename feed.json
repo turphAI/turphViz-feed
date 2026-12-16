@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:30:00-05:00",
+  "generated_at": "2026-12-16T17:46:20-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T22:25:32Z"
+      "heartbeat": "2026-12-16T22:36:21Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T17:23:43-05:00"
+      "heartbeat": "2026-12-16T17:36:20-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T17:23:43-05:00"
+      "heartbeat": "2026-12-16T17:36:20-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-16T19:06:07Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T17:23:50-05:00"
+      "heartbeat": "2026-12-16T17:36:21-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T17:23:13-05:00",
+      "heartbeat": "2026-12-16T17:36:21-05:00",
       "warnings": [
         "No pipeline activity in 204d"
       ]
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T06:30:05-05:00"
+      "heartbeat": "2026-12-16T17:36:21-05:00"
     },
     {
       "id": "vasospasm",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-16T08:05:07-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T17:23:30-05:00"
+      "heartbeat": "2026-12-16T17:36:20-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-16T17:23:43-05:00"
+      "heartbeat": "2026-12-16T17:36:21-05:00"
     }
   ],
   "edges": [
