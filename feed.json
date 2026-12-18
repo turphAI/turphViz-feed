@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T07:39:15-05:00",
+  "generated_at": "2026-12-18T08:09:17-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-18T12:36:51Z"
+      "heartbeat": "2026-12-18T13:06:51Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-18T07:36:29-05:00"
+      "heartbeat": "2026-12-18T08:06:29-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-18T07:36:28-05:00"
+      "heartbeat": "2026-12-18T08:06:28-05:00"
     },
     {
       "id": "newsletter",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-17T19:07:51Z",
+      "last_run_at": "2026-12-18T13:02:32Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-18T07:36:33-05:00"
+      "heartbeat": "2026-12-18T08:06:33-05:00"
     },
     {
       "id": "relo",
@@ -160,9 +160,9 @@
       "kind": "pipeline",
       "desc": "Wearable/weather ingestion + correlation research for a coronary vasospasm case; only pipeline-health metadata surfaces, never the underlying clinical data.",
       "status": "ok",
-      "last_run_at": "2026-12-17T08:05:03-05:00",
+      "last_run_at": "2026-12-18T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-18T07:36:28-05:00"
+      "heartbeat": "2026-12-18T08:06:28-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-18T07:36:29-05:00"
+      "heartbeat": "2026-12-18T08:06:29-05:00"
     }
   ],
   "edges": [
@@ -221,6 +221,31 @@
   ],
   "events": [
     {
+      "id": "digest_published-2026-12-18-morning",
+      "at": "2026-12-18T13:02:32Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Morning digest · kept 12/3",
+      "detail_url": "#/news/2026-12-18-morning",
+      "magnitude": 0.444
+    },
+    {
+      "id": "weather_run-2026-12-18",
+      "at": "2026-12-18T08:05:05-05:00",
+      "app": "vasospasm",
+      "kind": "run_completed",
+      "headline": "Weather ingest completed — 7 weather days, 168 hourly rows",
+      "detail_url": null
+    },
+    {
+      "id": "oura_run-2026-12-18",
+      "at": "2026-12-18T08:00:11-05:00",
+      "app": "vasospasm",
+      "kind": "run_completed",
+      "headline": "Oura ingest completed — 5930 rows across 10 endpoints",
+      "detail_url": null
+    },
+    {
       "id": "digest_published-2026-12-17-afternoon",
       "at": "2026-12-17T19:07:51Z",
       "app": "newsletter",
@@ -237,22 +262,6 @@
       "headline": "Morning digest · kept 26/6",
       "detail_url": "#/news/2026-12-17-morning",
       "magnitude": 0.634
-    },
-    {
-      "id": "weather_run-2026-12-17",
-      "at": "2026-12-17T08:05:03-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Weather ingest completed — 7 weather days, 168 hourly rows",
-      "detail_url": null
-    },
-    {
-      "id": "oura_run-2026-12-17",
-      "at": "2026-12-17T08:00:14-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Oura ingest completed — 7425 rows across 10 endpoints",
-      "detail_url": null
     },
     {
       "id": "digest_published-2026-12-16-afternoon",
@@ -656,16 +665,20 @@
       "headline": "Afternoon digest · kept 27/4",
       "detail_url": "#/news/2026-11-25-afternoon",
       "magnitude": 0.643
-    },
-    {
-      "id": "digest_published-2026-11-25-morning",
-      "at": "2026-11-25T13:05:23Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Morning digest · kept 26/5",
-      "detail_url": "#/news/2026-11-25-morning",
-      "magnitude": 0.634
     }
   ],
-  "attention": []
+  "attention": [
+    {
+      "id": "repo:laptop:hiking",
+      "app": "hiking",
+      "priority": 1,
+      "headline": "hiking (laptop): main 1 behind origin/main"
+    },
+    {
+      "id": "repo:laptop:witness",
+      "app": "witness",
+      "priority": 1,
+      "headline": "witness (laptop): main 1 behind origin/main"
+    }
+  ]
 }
