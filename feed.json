@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:41:22-05:00",
+  "generated_at": "2026-12-19T14:11:24-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-19T18:37:14Z"
+      "heartbeat": "2026-12-19T19:07:14Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-19T13:36:35-05:00"
+      "heartbeat": "2026-12-19T14:06:35-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-19T13:36:35-05:00"
+      "heartbeat": "2026-12-19T14:06:35-05:00"
     },
     {
       "id": "newsletter",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-19T13:04:31Z",
+      "last_run_at": "2026-12-19T19:01:27Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-19T13:36:42-05:00"
+      "heartbeat": "2026-12-19T14:06:42-05:00"
     },
     {
       "id": "relo",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-19T08:05:06-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-19T13:36:34-05:00"
+      "heartbeat": "2026-12-19T14:06:34-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-19T13:36:35-05:00"
+      "heartbeat": "2026-12-19T14:06:36-05:00"
     }
   ],
   "edges": [
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-19-afternoon",
+      "at": "2026-12-19T19:01:27Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Afternoon digest · kept 5/2",
+      "detail_url": "#/news/2026-12-19-afternoon",
+      "magnitude": 0.25
+    },
     {
       "id": "digest_published-2026-12-19-morning",
       "at": "2026-12-19T13:04:31Z",
@@ -656,15 +665,6 @@
       "headline": "Morning digest · kept 10/2",
       "detail_url": "#/news/2026-11-27-morning",
       "magnitude": 0.4
-    },
-    {
-      "id": "digest_published-2026-11-26-afternoon",
-      "at": "2026-11-26T19:03:21Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Afternoon digest · kept 18/3",
-      "detail_url": "#/news/2026-11-26-afternoon",
-      "magnitude": 0.545
     }
   ],
   "attention": []
