@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T06:05:33-05:00",
+  "generated_at": "2026-12-21T07:42:46-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T11:00:01Z"
+      "heartbeat": "2026-12-21T12:37:46Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T05:36:45-05:00"
+      "heartbeat": "2026-12-21T07:36:45-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T05:36:45-05:00"
+      "heartbeat": "2026-12-21T07:36:45-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-20T19:04:27Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T05:36:53-05:00"
+      "heartbeat": "2026-12-21T07:36:54-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T05:36:35-05:00",
+      "heartbeat": "2026-12-21T07:36:36-05:00",
       "warnings": [
         "No pipeline activity in 209d"
       ]
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-20T06:30:04-05:00"
+      "heartbeat": "2026-12-21T06:30:05-05:00"
     },
     {
       "id": "vasospasm",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-20T08:05:04-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T05:36:42-05:00"
+      "heartbeat": "2026-12-21T07:36:43-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T05:36:45-05:00"
+      "heartbeat": "2026-12-21T07:36:45-05:00"
     }
   ],
   "edges": [
@@ -667,5 +667,41 @@
       "magnitude": 0.464
     }
   ],
-  "attention": []
+  "attention": [
+    {
+      "id": "newsletter:subscription_lapsed",
+      "app": "newsletter",
+      "priority": 2,
+      "headline": "Claude subscription login has lapsed — re-auth the mini before newsletter synthesis bills the API",
+      "detail_url": "#/app/newsletter"
+    },
+    {
+      "id": "auth:laptop-claude-subscription",
+      "app": "auth",
+      "priority": 2,
+      "headline": "Claude CLI subscription login (sweep reviewer + digest synthesis) has lapsed on laptop — re-auth; automation that needs it is failing silently",
+      "node": "ops.auth"
+    },
+    {
+      "id": "auth:laptop-anthropic-api-credit",
+      "app": "auth",
+      "priority": 2,
+      "headline": "Anthropic API key and credit (navigator, concept graph, review and fallback calls) has lapsed on laptop — re-auth; automation that needs it is failing silently",
+      "node": "ops.auth"
+    },
+    {
+      "id": "auth:mini-claude-subscription",
+      "app": "auth",
+      "priority": 2,
+      "headline": "Claude CLI subscription login (sweep reviewer + digest synthesis) has lapsed on mini — re-auth; automation that needs it is failing silently",
+      "node": "ops.auth"
+    },
+    {
+      "id": "auth:mini-anthropic-api-credit",
+      "app": "auth",
+      "priority": 2,
+      "headline": "Anthropic API key and credit (navigator, concept graph, review and fallback calls) has lapsed on mini — re-auth; automation that needs it is failing silently",
+      "node": "ops.auth"
+    }
+  ]
 }
