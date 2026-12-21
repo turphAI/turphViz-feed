@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:13:10-05:00",
+  "generated_at": "2026-12-21T13:43:12-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T18:07:50Z"
+      "heartbeat": "2026-12-21T18:37:50Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T13:06:47-05:00"
+      "heartbeat": "2026-12-21T13:36:47-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T13:06:47-05:00"
+      "heartbeat": "2026-12-21T13:36:47-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-21T13:05:14Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T13:06:56-05:00"
+      "heartbeat": "2026-12-21T13:36:56-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T12:36:36-05:00",
+      "heartbeat": "2026-12-21T13:36:36-05:00",
       "warnings": [
         "No pipeline activity in 209d"
       ]
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-21T08:05:02-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T13:06:44-05:00"
+      "heartbeat": "2026-12-21T13:36:44-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-21T13:06:47-05:00"
+      "heartbeat": "2026-12-21T13:36:47-05:00"
     }
   ],
   "edges": [
@@ -668,13 +668,6 @@
     }
   ],
   "attention": [
-    {
-      "id": "newsletter:subscription_lapsed",
-      "app": "newsletter",
-      "priority": 2,
-      "headline": "Claude subscription login has lapsed — re-auth the mini before newsletter synthesis bills the API",
-      "detail_url": "#/app/newsletter"
-    },
     {
       "id": "auth:laptop-claude-subscription",
       "app": "auth",
