@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:45:20-05:00",
+  "generated_at": "2026-12-22T07:55:22-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T07:36:11-05:00"
+      "heartbeat": "2026-12-22T07:48:32-05:00"
     },
     {
       "id": "insurance",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-21T19:03:36Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T07:36:12-05:00"
+      "heartbeat": "2026-12-22T07:48:32-05:00"
     },
     {
       "id": "relo",
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T06:30:02-05:00"
+      "heartbeat": "2026-12-22T07:48:32-05:00"
     },
     {
       "id": "vasospasm",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T07:28:29-05:00"
+      "heartbeat": "2026-12-22T07:48:32-05:00"
     }
   ],
   "edges": [
