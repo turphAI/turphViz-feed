@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:46:03-05:00",
+  "generated_at": "2026-12-22T12:56:04-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T12:18:33-05:00"
+      "heartbeat": "2026-12-22T12:48:33-05:00"
     },
     {
       "id": "insurance",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-22T13:08:40Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T12:21:24-05:00"
+      "heartbeat": "2026-12-22T12:51:24-05:00"
     },
     {
       "id": "relo",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T12:24:30-05:00"
+      "heartbeat": "2026-12-22T12:54:30-05:00"
     }
   ],
   "edges": [
