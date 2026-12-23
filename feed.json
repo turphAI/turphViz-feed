@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:57:24-05:00",
+  "generated_at": "2026-12-22T21:07:26-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T20:36:14-05:00"
+      "heartbeat": "2026-12-22T21:06:14-05:00"
     },
     {
       "id": "newsletter",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-22T08:05:08-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-22T20:36:50-05:00"
+      "heartbeat": "2026-12-22T21:06:50-05:00"
     },
     {
       "id": "witness",
