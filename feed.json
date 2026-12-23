@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:19:50-05:00",
+  "generated_at": "2026-12-23T11:29:51-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-23T13:03:55Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T10:51:30-05:00"
+      "heartbeat": "2026-12-23T11:21:30-05:00"
     },
     {
       "id": "relo",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T10:54:35-05:00"
+      "heartbeat": "2026-12-23T11:24:35-05:00"
     }
   ],
   "edges": [
