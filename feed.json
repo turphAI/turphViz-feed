@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:00:18-05:00",
+  "generated_at": "2026-12-23T14:10:20-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T18:38:27Z"
+      "heartbeat": "2026-12-23T19:08:28Z"
     },
     {
       "id": "hiking",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T13:36:17-05:00"
+      "heartbeat": "2026-12-23T14:06:17-05:00"
     },
     {
       "id": "newsletter",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-23T13:03:55Z",
+      "last_run_at": "2026-12-23T19:06:20Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T13:51:31-05:00"
+      "heartbeat": "2026-12-23T14:06:20-05:00"
     },
     {
       "id": "relo",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-23T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T13:36:53-05:00"
+      "heartbeat": "2026-12-23T14:06:54-05:00"
     },
     {
       "id": "witness",
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-23-afternoon",
+      "at": "2026-12-23T19:06:20Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Afternoon digest · kept 31/7",
+      "detail_url": "#/news/2026-12-23-afternoon",
+      "magnitude": 0.674
+    },
     {
       "id": "digest_published-2026-12-23-morning",
       "at": "2026-12-23T13:03:55Z",
@@ -656,15 +665,6 @@
       "kind": "run_completed",
       "headline": "Monthly analysis completed — 10 tests, 0 candidates",
       "detail_url": null
-    },
-    {
-      "id": "digest_published-2026-11-30-afternoon",
-      "at": "2026-11-30T19:05:44Z",
-      "app": "newsletter",
-      "kind": "digest_published",
-      "headline": "Afternoon digest · kept 34/5",
-      "detail_url": "#/news/2026-11-30-afternoon",
-      "magnitude": 0.694
     }
   ],
   "attention": []
