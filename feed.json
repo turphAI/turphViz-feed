@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T20:41:30-05:00",
+  "generated_at": "2026-12-23T20:51:31-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-23T20:18:40-05:00"
+      "heartbeat": "2026-12-23T20:48:40-05:00"
     },
     {
       "id": "insurance",
