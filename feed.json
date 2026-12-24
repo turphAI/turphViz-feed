@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T09:23:55-05:00",
+  "generated_at": "2026-12-24T09:33:59-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T14:08:43Z"
+      "heartbeat": "2026-12-24T14:23:56Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T08:48:43-05:00"
+      "heartbeat": "2026-12-24T09:23:56-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T09:06:22-05:00"
+      "heartbeat": "2026-12-24T09:23:55-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-24T13:05:23Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T08:51:37-05:00"
+      "heartbeat": "2026-12-24T09:23:57-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T08:36:45-05:00",
+      "heartbeat": "2026-12-24T09:23:55-05:00",
       "warnings": [
         "No pipeline activity in 212d"
       ]
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T09:23:55-05:00"
+      "heartbeat": "2026-12-24T09:23:56-05:00"
     },
     {
       "id": "vasospasm",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-24T08:05:04-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T09:06:57-05:00"
+      "heartbeat": "2026-12-24T09:23:57-05:00"
     },
     {
       "id": "witness",
@@ -668,5 +668,13 @@
       "detail_url": null
     }
   ],
-  "attention": []
+  "attention": [
+    {
+      "id": "integrity:liveness:api",
+      "app": "integrity",
+      "priority": 2,
+      "headline": "turph /api/today is out of sync — unreachable or HTTP None",
+      "node": "ops.integrity"
+    }
+  ]
 }
