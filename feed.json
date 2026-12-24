@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T09:03:45-05:00",
+  "generated_at": "2026-12-24T09:13:47-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T14:00:06Z"
+      "heartbeat": "2026-12-24T14:08:43Z"
     },
     {
       "id": "hiking",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T08:36:21-05:00"
+      "heartbeat": "2026-12-24T09:06:22-05:00"
     },
     {
       "id": "newsletter",
@@ -162,7 +162,7 @@
       "status": "ok",
       "last_run_at": "2026-12-24T08:05:04-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T08:36:57-05:00"
+      "heartbeat": "2026-12-24T09:06:57-05:00"
     },
     {
       "id": "witness",
@@ -668,12 +668,5 @@
       "detail_url": null
     }
   ],
-  "attention": [
-    {
-      "id": "repo:laptop:hiking",
-      "app": "hiking",
-      "priority": 1,
-      "headline": "hiking (laptop): main 1 behind origin/main"
-    }
-  ]
+  "attention": []
 }
