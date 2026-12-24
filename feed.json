@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T09:13:47-05:00",
+  "generated_at": "2026-12-24T09:23:55-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -152,7 +152,7 @@
       "status": "ok",
       "last_run_at": "2026-12-01T03:04:57.220749-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T06:30:04-05:00"
+      "heartbeat": "2026-12-24T09:23:55-05:00"
     },
     {
       "id": "vasospasm",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T08:54:39-05:00"
+      "heartbeat": "2026-12-24T09:23:54-05:00"
     }
   ],
   "edges": [
