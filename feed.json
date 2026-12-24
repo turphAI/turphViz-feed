@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:54:19-05:00",
+  "generated_at": "2026-12-24T14:04:21-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -73,9 +73,9 @@
         "run_failed"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-24T13:05:23Z",
+      "last_run_at": "2026-12-24T19:02:20Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-24T13:53:58-05:00"
+      "heartbeat": "2026-12-24T14:02:21-05:00"
     },
     {
       "id": "relo",
@@ -220,6 +220,15 @@
     }
   ],
   "events": [
+    {
+      "id": "digest_published-2026-12-24-afternoon",
+      "at": "2026-12-24T19:02:20Z",
+      "app": "newsletter",
+      "kind": "digest_published",
+      "headline": "Afternoon digest · kept 13/2",
+      "detail_url": "#/news/2026-12-24-afternoon",
+      "magnitude": 0.464
+    },
     {
       "id": "digest_published-2026-12-24-morning",
       "at": "2026-12-24T13:05:23Z",
@@ -658,14 +667,6 @@
       "headline": "Morning digest · kept 15/5",
       "detail_url": "#/news/2026-12-01-morning",
       "magnitude": 0.5
-    },
-    {
-      "id": "lag_analysis_run-2026-12-01",
-      "at": "2026-12-01T08:10:10-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Lag analysis completed — 9 tests, 1 candidates",
-      "detail_url": null
     }
   ],
   "attention": []
