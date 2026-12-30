@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:24:36-05:00",
+  "generated_at": "2026-12-30T07:34:37-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-30T11:55:51Z"
+      "heartbeat": "2026-12-30T12:25:52Z"
     },
     {
       "id": "hiking",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-29T19:02:17Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-30T06:54:40-05:00"
+      "heartbeat": "2026-12-30T07:24:40-05:00"
     },
     {
       "id": "relo",
