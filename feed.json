@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:17:07-05:00",
+  "generated_at": "2026-12-31T08:27:09-05:00",
   "nodes": [
     {
       "id": "turph",
@@ -40,7 +40,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T12:56:11Z"
+      "heartbeat": "2026-12-31T13:26:11Z"
     },
     {
       "id": "hiking",
@@ -50,7 +50,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T07:54:35-05:00"
+      "heartbeat": "2026-12-31T08:24:35-05:00"
     },
     {
       "id": "insurance",
@@ -60,7 +60,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T07:54:35-05:00"
+      "heartbeat": "2026-12-31T08:24:35-05:00"
     },
     {
       "id": "newsletter",
@@ -75,7 +75,7 @@
       "status": "ok",
       "last_run_at": "2026-12-31T13:07:37Z",
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T08:07:37-05:00"
+      "heartbeat": "2026-12-31T08:24:48-05:00"
     },
     {
       "id": "relo",
@@ -139,7 +139,7 @@
       "status": "stale",
       "last_run_at": "2026-05-26T00:00:00-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T07:24:18-05:00",
+      "heartbeat": "2026-12-31T08:24:18-05:00",
       "warnings": [
         "No pipeline activity in 219d"
       ]
@@ -160,9 +160,9 @@
       "kind": "pipeline",
       "desc": "Wearable/weather ingestion + correlation research for a coronary vasospasm case; only pipeline-health metadata surfaces, never the underlying clinical data.",
       "status": "ok",
-      "last_run_at": "2026-12-30T08:05:04-05:00",
+      "last_run_at": "2026-12-31T08:05:05-05:00",
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T07:54:32-05:00"
+      "heartbeat": "2026-12-31T08:24:32-05:00"
     },
     {
       "id": "witness",
@@ -172,7 +172,7 @@
       "status": "ok",
       "last_run_at": null,
       "queue_depth": 0,
-      "heartbeat": "2026-12-31T07:54:31-05:00"
+      "heartbeat": "2026-12-31T08:24:31-05:00"
     }
   ],
   "edges": [
@@ -230,6 +230,22 @@
       "magnitude": 0.746
     },
     {
+      "id": "weather_run-2026-12-31",
+      "at": "2026-12-31T08:05:05-05:00",
+      "app": "vasospasm",
+      "kind": "run_completed",
+      "headline": "Weather ingest completed — 7 weather days, 168 hourly rows",
+      "detail_url": null
+    },
+    {
+      "id": "oura_run-2026-12-31",
+      "at": "2026-12-31T08:00:13-05:00",
+      "app": "vasospasm",
+      "kind": "run_completed",
+      "headline": "Oura ingest completed — 5556 rows across 10 endpoints",
+      "detail_url": null
+    },
+    {
       "id": "digest_published-2026-12-30-afternoon",
       "at": "2026-12-30T19:04:01Z",
       "app": "newsletter",
@@ -246,22 +262,6 @@
       "headline": "Morning digest · kept 19/2",
       "detail_url": "#/news/2026-12-30-morning",
       "magnitude": 0.559
-    },
-    {
-      "id": "weather_run-2026-12-30",
-      "at": "2026-12-30T08:05:04-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Weather ingest completed — 7 weather days, 168 hourly rows",
-      "detail_url": null
-    },
-    {
-      "id": "oura_run-2026-12-30",
-      "at": "2026-12-30T08:00:09-05:00",
-      "app": "vasospasm",
-      "kind": "run_completed",
-      "headline": "Oura ingest completed — 4969 rows across 10 endpoints",
-      "detail_url": null
     },
     {
       "id": "digest_published-2026-12-29-afternoon",
